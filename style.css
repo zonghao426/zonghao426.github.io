@@ -18,6 +18,11 @@
 
 html {
   font-size: 17px;
+  scroll-behavior: smooth;
+}
+
+h2 {
+    scroll-margin-top: 80px;
 }
 
 body {
